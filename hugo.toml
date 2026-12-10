@@ -1,0 +1,4 @@
+baseURL = 'https://maxdebono.com/'
+locale = 'en-gb'
+title = "MdB's site"
+theme = 'xmin'
